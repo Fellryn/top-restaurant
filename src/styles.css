@@ -1,3 +1,81 @@
-body {
-    background-color: rebeccapurple;
+.container {
+    display: grid;
+    grid: 50px 9fr / 1fr 9fr 1fr;
 }
+
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    grid-column: 2;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.tab-list {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.tab-list > li {
+    display: inline;
+}
+
+button {
+    border: none;
+    border-radius: 5px;
+    padding: 8px 32px;
+    background-color: aqua;
+}
+
+#content {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 10px;
+}
+
+.section {
+    background-color: aqua;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.section.middle {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.section.middle > div {
+    flex: 1 0 clamp(400px, 45%, 600px);
+    text-align: center;
+}
+
+.section.middle .image {
+    border: 1px dashed black;
+    border-radius: 5px;
+    width: 400px;
+    height: 400px;
+
+}
+
+.section:not(:first-child){
+    margin-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    #content {
+        grid-column: 1 / span 3;
+    }
+}
+

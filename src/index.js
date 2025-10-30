@@ -7,5 +7,7 @@
 
 import "./styles.css";
 import { greeting } from "./greeting.js";
+import buildHome from "./home.js";
 
 console.log(greeting);
+buildHome();
