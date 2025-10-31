@@ -1,3 +1,11 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-image: linear-gradient(to top, #344E41, #62967c)
+}
+
 .container {
     display: grid;
     grid: 50px 9fr / 1fr 9fr 1fr;
@@ -32,7 +40,18 @@ button {
     border: none;
     border-radius: 5px;
     padding: 8px 32px;
-    background-color: aqua;
+    background-color: #3A5A40;
+    color: white;
+    font-weight: bold;
+    transition: background-color 150ms;
+}
+
+button:hover {
+    background-color: #567e5d;
+}
+
+button:active {
+    background-color: #2f4934;
 }
 
 #content {
@@ -42,7 +61,7 @@ button {
 }
 
 .section {
-    background-color: aqua;
+    background-color: #A3B18A;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
