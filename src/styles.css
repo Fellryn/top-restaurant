@@ -2,8 +2,14 @@
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+html,
 body {
-    background-image: linear-gradient(to top, #344E41, #62967c)
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: linear-gradient(to top, #344E41, #62967c);
 }
 
 .container {
